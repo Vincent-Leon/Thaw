@@ -22,7 +22,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let notchPanelController = NotchPanelController()
     /// Items modules keep shown with thaw://reveal-item?hold=true; a module's
     /// holds go when it stops running.
-    private lazy var heldItemReveals: HeldItemReveals = {
+    private(set) lazy var heldItemReveals: HeldItemReveals = {
         let holds = HeldItemReveals(
             reveal: { [unowned self] in appState.menuBarManager.sectionController.revealItemTemporarily($0) },
             conceal: { [unowned self] in appState.menuBarManager.sectionController.concealTemporarilyRevealedItem($0) }

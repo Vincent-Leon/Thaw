@@ -211,8 +211,7 @@ nonisolated enum Defaults {
 
     /// Runs registerDefaults() on first use.
     ///
-    /// Every accessor reads this first, so registration never depends on
-    /// app-launch code.
+    /// Every accessor reads this first, so registration never depends on app-launch code.
     private static let registered: Void = registerDefaults()
 }
 
@@ -235,6 +234,7 @@ extension Defaults {
         case hiddenSidebarPanes = "HiddenSidebarPanes"
         case settingsInOwnProcess = "SettingsInOwnProcess"
         case menuBarItemAlertReveals = "MenuBarItemAlertReveals"
+        case menuBarItemNormalTitles = "MenuBarItemNormalTitles"
         case autoZenWhileSharingScreen = "AutoZenWhileSharingScreen"
         case menuBarAppearanceSpaceOverrides = "MenuBarAppearanceSpaceOverrides"
         case spaceMenuBarChoices = "SpaceMenuBarChoices"
