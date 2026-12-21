@@ -24,6 +24,10 @@ the items under New and Fixed.
 
 ## [Unreleased]
 
+### New
+
+- **Keep WeChat and WeCom in the menu bar while they show an unread count.** In Layout, enable "Show when its icon changes" and choose "Keep shown while unread". Thaw checks the Dock badge if the menu bar title is unavailable. For other apps that change their menu bar title, choose Use Current to save a normal title. The item hides again when the title returns to normal.
+
 ### Fixed
 
 - With the Split menu bar shape, you can move menu bar items by ⌘-dragging them again. Thaw stops reading the bar while you hold ⌘, and the shape catches up when you let go. Reported by @arcaartem in [#1964](https://github.com/thaw-app/Thaw/issues/1964).

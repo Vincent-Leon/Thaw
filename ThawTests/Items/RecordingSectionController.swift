@@ -101,9 +101,7 @@ final class RecordingSectionController: MenuBarSectionControlling, ObservedOrder
         []
     }
 
-    var effectivelyConcealedIdentifiers: Set<String> {
-        []
-    }
+    var effectivelyConcealedIdentifiers = Set<String>()
 
     var shouldBridgeClockActivation: Bool {
         false

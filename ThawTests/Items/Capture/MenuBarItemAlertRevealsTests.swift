@@ -105,6 +105,27 @@ struct MenuBarItemAlertRevealWatcherTests {
         #expect(controller.scheduledConceals == [tagA.tagIdentifier])
     }
 
+    @Test("A changing picture cannot start a hide timer for an item watched by title")
+    func titleTakesPriority() {
+        let id = tagA.tagIdentifier
+        MenuBarItemAlertReveals.setEnabled(true, for: id)
+        MenuBarItemNormalTitles.setNormal("Item-0", for: id)
+        let controller = controller([tagA: .hidden])
+        let watcher = MenuBarItemAlertRevealWatcher()
+
+        watcher.process([tagA: Self.glyph(red: 1)], sectionController: controller)
+        watcher.titleWatcher.process([id: " 2"], sectionController: controller)
+        watcher.process([tagA: Self.glyph(red: 0)], sectionController: controller)
+        #expect(controller.temporaryReveals == [id])
+        #expect(controller.scheduledConceals.isEmpty)
+
+        MenuBarItemNormalTitles.forget(id)
+        watcher.process([tagA: Self.glyph(red: 1)], sectionController: controller)
+        #expect(controller.scheduledConceals.isEmpty)
+        watcher.process([tagA: Self.glyph(red: 0)], sectionController: controller)
+        #expect(controller.scheduledConceals == [id])
+    }
+
     @Test("A visible, unassigned or not opted-in item is never revealed")
     func onlyConcealedOptedInItems() {
         let tagC = MenuBarItemTag(namespace: .string("com.example.alert"), title: "C", instanceIndex: 0)
