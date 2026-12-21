@@ -675,13 +675,13 @@ public nonisolated enum MenuBarItemAXProvider {
         return restoredIdentities(snapshot).freshItems
     }
 
-    /// Re-reads the owners a thumbnail pass names. It runs every refresh tick,
-    /// so it waits out a discovery walk in flight rather than cancelling it.
+    /// Periodic reads wait for discovery. Cropping needs every owner's geometry to catch overlaps.
+    /// Title reads can use individual answers even when the other owners were never asked.
     @concurrent
-    public static func menuBarItemsForCaptureConcurrent(knownOwners: Set<pid_t>) async -> [MenuBarItem]? {
+    public static func menuBarItemsForCaptureConcurrent(knownOwners: Set<pid_t>, requireAllOwners: Bool = true) async -> [MenuBarItem]? {
         guard let snapshot = await inventoryGate.snapshot(
             freshOnly: true, scope: .requestedOwners, priorityOwners: knownOwners, preemptsDiscovery: false
-        ), snapshot.hasFreshOwnerInventory else { return nil }
+        ), !requireAllOwners || snapshot.hasFreshOwnerInventory else { return nil }
         return restoredIdentities(snapshot).freshItems
     }
 

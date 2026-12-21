@@ -224,8 +224,6 @@ final class AppState {
     private lazy var bootstrapTask = Task { @MainActor [self] in
         ToolsSettings.startDiagnosticLogging()
 
-        diagLog.debug("bootstrap: starting AppState setup sequence")
-
         // Choose helper capture routing once, before any subsystem captures a frame.
         ScreenCapture.routesThroughCaptureService = Defaults.bool(forKey: .captureViaXPCService) && !CapturePeerSigning.enforcementIsOff
         permissions.stopAllChecks()
@@ -236,6 +234,8 @@ final class AppState {
         spaceDirectory.start(changes: spaceChanges)
         spaceMenuBarKeeper.start(directory: spaceDirectory, agentRestarts: SpaceMenuBarKeeper.liveAgentRestarts())
         settings.performSetup(with: self)
+        // Read live status items before the first restriction parks them.
+        await alertRevealWatcher.titleWatcher.prepareForConcealment(in: self)
         menuBarManager.performSetup(with: self, activeDisplayWatcher: activeDisplayWatcher, displays: displayEnvironment)
         spaceIndicator.start(settings: settings.spaces, changes: spaceChanges, directory: spaceDirectory)
         barSettlingObservers.observe(revealedSections: menuBarManager.revealedSectionChanges)

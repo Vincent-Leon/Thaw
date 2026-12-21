@@ -38,9 +38,6 @@ struct LayoutBarItemInspector: View {
     /// Commit on submit and dismissal so clicking away does not lose a rename.
     @State private var draftName: String
 
-    /// MenuBarItemAlertReveals has no observable projection; keep a local copy and write through.
-    @State private var revealsOnIconChange: Bool
-
     @FocusState private var isNameFocused: Bool
 
     init(
@@ -56,9 +53,6 @@ struct LayoutBarItemInspector: View {
         self.appState = appState
         self.onShowAllActions = onShowAllActions
         _draftName = State(initialValue: item.customName ?? "")
-        _revealsOnIconChange = State(
-            initialValue: MenuBarItemAlertReveals.contains(item.tag.tagIdentifier)
-        )
     }
 
     var body: some View {
@@ -183,11 +177,7 @@ struct LayoutBarItemInspector: View {
     /// Share the menu's alert-reveal setter; other actions remain in the full menu.
     private var actions: some View {
         VStack(alignment: .leading, spacing: ThawSpacing.base) {
-            Toggle("Show when its icon changes", isOn: $revealsOnIconChange)
-                .font(ThawType.body)
-                .onChange(of: revealsOnIconChange) { _, isOn in
-                    MenuBarItemAlertReveals.setEnabled(isOn, for: item.tag.tagIdentifier)
-                }
+            LayoutInspectorAlertRevealControls(item: item)
             LayoutItemHoverToggle(identifier: item.tag.tagIdentifier)
                 .font(ThawType.body)
 

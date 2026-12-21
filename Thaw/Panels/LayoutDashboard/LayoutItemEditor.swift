@@ -103,6 +103,23 @@ private struct LayoutItemAlertRevealToggle: View {
     }
 }
 
+/// The item's normal state, for an item set to show when its icon changes:
+/// with one saved, the item stays shown while its title differs from it.
+private struct LayoutItemNormalStateRow: View {
+    let item: MenuBarItem
+
+    var body: some View {
+        // Read so a write from elsewhere redraws the row.
+        _ = MenuBarItemSwitchRevision.shared.value
+        let identifier = item.tag.tagIdentifier
+        return Group {
+            if MenuBarItemAlertReveals.contains(identifier) {
+                LayoutItemNormalStateControls(identifier: identifier)
+            }
+        }
+    }
+}
+
 /// Show When Their Icons Change for every selected item at once, as in their menu.
 private struct LayoutSelectionAlertRevealToggle: View {
     let identifiers: [String]
@@ -196,6 +213,7 @@ private struct LayoutSingleItemEditor: View {
                 }
             }
             LayoutItemAlertRevealToggle(identifier: item.tag.tagIdentifier)
+            LayoutItemNormalStateRow(item: item)
             LayoutItemHoverToggle(identifier: item.tag.tagIdentifier)
         }
         LayoutItemAppSection(details: LayoutItemAppDetails(item: item))
