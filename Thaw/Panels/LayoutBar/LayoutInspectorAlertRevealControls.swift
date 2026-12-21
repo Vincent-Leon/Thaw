@@ -48,7 +48,12 @@ struct LayoutItemNormalStateControls: View {
 
     var body: some View {
         Group {
-            if MenuBarItemNormalTitles.usesUnreadCount(identifier) {
+            if identifier == TailscaleConnection.itemIdentifier {
+                Text("Stays shown while Tailscale is disconnected.")
+                    .font(ThawType.caption)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else if MenuBarItemNormalTitles.usesUnreadCount(identifier) {
                 Toggle("Keep shown while unread", isOn: Binding(
                     get: { title != nil },
                     set: { enabled in
@@ -68,6 +73,7 @@ struct LayoutItemNormalStateControls: View {
         .onChange(of: identifier) { reload() }
         .onChange(of: MenuBarItemSwitchRevision.shared.value) { reload() }
         .task(id: title) {
+            guard identifier != TailscaleConnection.itemIdentifier else { return }
             while title == MenuBarItemNormalTitles.pendingRead {
                 do {
                     try await Task.sleep(for: .seconds(1))

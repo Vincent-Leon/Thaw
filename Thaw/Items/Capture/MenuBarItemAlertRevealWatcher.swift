@@ -25,11 +25,16 @@ enum MenuBarItemAlertReveals {
         triggersOn ? saved : []
     }
 
-    /// The items that need pictures. The title watcher handles those with a normal title.
+    /// These items have a signal that stays readable while the icon is hidden.
+    static var stateItems: Set<String> {
+        MenuBarItemNormalTitles.identifiers().union([TailscaleConnection.itemIdentifier])
+    }
+
+    /// The items that need pictures. A timed reveal must not compete with a held one.
     /// Without an app state the module counts as off.
     static func watched(in appState: AppState?, triggersOn: Bool? = nil) -> Set<String> {
         watched(saved: identifiers(), triggersOn: triggersOn ?? appState?.moduleHost.isEnabled(.triggers) ?? false)
-            .subtracting(MenuBarItemNormalTitles.identifiers())
+            .subtracting(stateItems)
     }
 
     static func contains(_ identifier: String) -> Bool {
@@ -91,8 +96,7 @@ final class MenuBarItemAlertRevealWatcher {
 
     /// The saved choice as the Triggers page lists it. The watcher reads the saved one itself at each capture.
     let choices = AlertRevealChoices()
-    /// Keeps opted-in items with a normal title shown while their title differs,
-    /// which works while they are hidden, when there are no pictures to compare.
+    /// Keeps opted-in items shown until their title or connection returns to normal.
     let titleWatcher = MenuBarItemTitleRevealWatcher()
 
     func performSetup(with appState: AppState) {
@@ -130,7 +134,7 @@ final class MenuBarItemAlertRevealWatcher {
         now: ContinuousClock.Instant = .now
     ) {
         // Icon changes are one of the triggers, so they stop with the Triggers module.
-        // A picture taken during a title reveal must never start a timed conceal.
+        // A picture taken during a held reveal must never start a timed conceal.
         let enabled = MenuBarItemAlertReveals.watched(in: appState, triggersOn: triggersOn)
         guard !enabled.isEmpty else {
             baselines.removeAll()
