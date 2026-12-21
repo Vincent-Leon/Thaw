@@ -26,6 +26,7 @@ the items under New and Fixed.
 
 ### New
 
+- **Keep Tailscale visible while disconnected.** For the standalone Mac app, hide the icon and turn on "Show when its icon changes" in Layout. Thaw shows the icon until the VPN reconnects.
 - **Keep WeChat and WeCom in the menu bar while they show an unread count.** In Layout, enable "Show when its icon changes" and choose "Keep shown while unread". Thaw checks the Dock badge if the menu bar title is unavailable. For other apps that change their menu bar title, choose Use Current to save a normal title. The item hides again when the title returns to normal.
 
 ## [3.0.1] - 2026-12-15

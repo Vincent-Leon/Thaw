@@ -9,8 +9,7 @@ import Foundation
 import MenuBarModel
 import ThawAXProvider
 
-/// Watches titles because an app can publish its unread count even when
-/// the hidden item has no pixels to capture.
+/// Watches titles and VPN status even when the hidden item has no pixels to capture.
 @MainActor
 final class MenuBarItemTitleRevealWatcher {
     private let diagLog = DiagLog(category: "MenuBarItemTitleRevealWatcher")
@@ -55,7 +54,7 @@ final class MenuBarItemTitleRevealWatcher {
 
     static func watched(triggersOn: Bool) -> Set<String> {
         MenuBarItemAlertReveals.watched(saved: MenuBarItemAlertReveals.identifiers(), triggersOn: triggersOn)
-            .intersection(MenuBarItemNormalTitles.identifiers())
+            .intersection(MenuBarItemAlertReveals.stateItems)
     }
 
     private func poll() async {
@@ -63,7 +62,8 @@ final class MenuBarItemTitleRevealWatcher {
         let watched = Self.watched(triggersOn: appState.moduleHost.isEnabled(.triggers))
         guard !watched.isEmpty || !shownUntilNormal.isEmpty else { return }
         let revision = MenuBarItemSwitchRevision.shared.value
-        var titles = await Self.readTitles(for: watched, among: appState.itemManager.managedItems)
+        let vpn = TailscaleConnection.itemIdentifier
+        var titles = await Self.readTitles(for: watched.subtracting([vpn]), among: appState.itemManager.managedItems)
         let controller = appState.menuBarManager.sectionController
         let missing = Self.missingChatApps(watched: watched, titles: [:])
         let discover = missing.keys.contains { !controller.effectivelyConcealedIdentifiers.contains($0) || observations[$0] == nil }
@@ -71,6 +71,7 @@ final class MenuBarItemTitleRevealWatcher {
         let needsBadge = missing.filter { titles[$0.key] == nil && hosted[$0.key] == nil }
         let diagnose = needsBadge.keys.contains { observations[$0] == nil }
         let badges = needsBadge.isEmpty ? [:] : await ChatDockBadges.read(needsBadge, diagnose: diagnose)
+        let connection: TailscaleConnection = watched.contains(vpn) ? await TailscaleConnection.read() : .unknown
         guard !Task.isCancelled, revision == MenuBarItemSwitchRevision.shared.value else { return }
         titles.merge(hosted) { title, _ in title }
         for (id, badge) in badges {
@@ -83,20 +84,28 @@ final class MenuBarItemTitleRevealWatcher {
         }
         positiveBadges.formIntersection(needsBadge.keys)
         observations = observations.filter { watched.contains($0.key) }
+        if watched.contains(vpn) {
+            record(vpn, signal: "connection=\(connection.rawValue)", controller: controller)
+        }
         for id in watched where MenuBarItemNormalTitles.usesUnreadCount(id) {
             let source = badges[id] != nil ? "dock" : hosted[id] != nil ? "status or inventory" : "inventory"
             let count = titles[id].map { String(ChatDockBadges.hasCount($0)) } ?? "unknown"
-            let section = controller.sectionAssignment[id]?.rawValue ?? "unassigned"
-            let state = "source=\(source) count=\(count) section=\(section) concealed=\(controller.effectivelyConcealedIdentifiers.contains(id))"
-            if observations.updateValue(state, forKey: id) != state {
-                diagLog.debug("Watching \(id) \(state)")
-            }
+            record(id, signal: "source=\(source) count=\(count)", controller: controller)
         }
         process(
             titles,
+            tailscale: connection,
             sectionController: appState.menuBarManager.sectionController,
             triggersOn: appState.moduleHost.isEnabled(.triggers)
         )
+    }
+
+    private func record(_ id: String, signal: String, controller: any MenuBarSectionControlling) {
+        let section = controller.sectionAssignment[id]?.rawValue ?? "unassigned"
+        let state = "\(signal) section=\(section) concealed=\(controller.effectivelyConcealedIdentifiers.contains(id))"
+        if observations.updateValue(state, forKey: id) != state {
+            diagLog.debug("Watching \(id) \(state)")
+        }
     }
 
     static func missingChatApps(watched: Set<String>, titles: [String: String]) -> [String: String] {
@@ -135,16 +144,17 @@ final class MenuBarItemTitleRevealWatcher {
         return titles
     }
 
-    /// A missing title says nothing about the unread count. Keep an existing
-    /// reveal until the app answers again or the user turns it off.
+    /// Missing observations leave an existing reveal alone until the app
+    /// answers again or the user turns it off.
     func process(
         _ titles: [String: String],
+        tailscale: TailscaleConnection = .unknown,
         sectionController: any MenuBarSectionControlling,
         triggersOn: Bool = true,
         now: ContinuousClock.Instant = .now
     ) {
         let watched = Self.watched(triggersOn: triggersOn)
-        let missing = watched.subtracting(titles.keys)
+        let missing = watched.subtracting(titles.keys).subtracting([TailscaleConnection.itemIdentifier])
         for identifier in missing.subtracting(missingTitles).sorted() {
             diagLog.debug("Waiting for a fresh title from \(identifier)")
         }
@@ -153,17 +163,7 @@ final class MenuBarItemTitleRevealWatcher {
             release(identifier, sectionController: sectionController)
         }
         for identifier in watched.sorted() {
-            guard let raw = titles[identifier], let saved = MenuBarItemNormalTitles.title(for: identifier) else { continue }
-            let title = MenuBarItemNormalTitles.normalized(raw)
-            if saved == MenuBarItemNormalTitles.pendingRead {
-                MenuBarItemNormalTitles.setNormal(title, for: identifier)
-                diagLog.info("Saved normal title for \(identifier)")
-            }
-            let differs: Bool = if MenuBarItemNormalTitles.usesUnreadCount(identifier) {
-                ChatDockBadges.hasCount(title)
-            } else {
-                saved != MenuBarItemNormalTitles.pendingRead && title != saved
-            }
+            guard let differs = differsFromNormal(identifier, title: titles[identifier], tailscale: tailscale) else { continue }
             let section = sectionController.sectionAssignment[identifier] ?? sectionController.authoredSection(for: identifier)
             if differs, section != .visible {
                 reveal(identifier, sectionController: sectionController, now: now)
@@ -171,6 +171,22 @@ final class MenuBarItemTitleRevealWatcher {
                 release(identifier, sectionController: sectionController)
             }
         }
+    }
+
+    private func differsFromNormal(_ identifier: String, title raw: String?, tailscale: TailscaleConnection) -> Bool? {
+        if identifier == TailscaleConnection.itemIdentifier {
+            return tailscale == .unknown ? nil : tailscale == .disconnected
+        }
+        guard let raw, let saved = MenuBarItemNormalTitles.title(for: identifier) else { return nil }
+        let title = MenuBarItemNormalTitles.normalized(raw)
+        if saved == MenuBarItemNormalTitles.pendingRead {
+            MenuBarItemNormalTitles.setNormal(title, for: identifier)
+            diagLog.info("Saved normal title for \(identifier)")
+        }
+        if MenuBarItemNormalTitles.usesUnreadCount(identifier) {
+            return ChatDockBadges.hasCount(title)
+        }
+        return saved != MenuBarItemNormalTitles.pendingRead && title != saved
     }
 
     private func reveal(
@@ -182,7 +198,7 @@ final class MenuBarItemTitleRevealWatcher {
             return
         }
         if let last = lastReveals[identifier], last.duration(to: now) < Self.revealRetry { return }
-        diagLog.info("Title changed for \(identifier), keeping the item shown")
+        diagLog.info("Keeping \(identifier) shown until it returns to normal")
         shownUntilNormal.insert(identifier)
         lastReveals[identifier] = now
         if let holds {
@@ -194,7 +210,7 @@ final class MenuBarItemTitleRevealWatcher {
 
     private func release(_ identifier: String, sectionController: any MenuBarSectionControlling) {
         guard shownUntilNormal.remove(identifier) != nil else { return }
-        diagLog.info("Releasing title reveal for \(identifier)")
+        diagLog.info("Releasing held reveal for \(identifier)")
         lastReveals[identifier] = nil
         if let holds {
             holds.release(identifier, for: Self.holder)
