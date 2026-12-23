@@ -24747,6 +24747,124 @@
         }
       }
     },
+    "Access to one file needed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je vyžadován přístup k jednomu souboru"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugriff auf eine Datei erforderlich"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acceso a un archivo necesario"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accès à un fichier nécessaire"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hozzáférés szükséges egy fájlhoz"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akses ke satu file diperlukan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "È necessario l'accesso a un file"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 つのファイルへのアクセスが必要"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하나의 파일에 대한 액세스가 필요합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toegang tot één bestand vereist"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Potrzebny dostęp do jednego pliku"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acesso a um arquivo necessário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нужен доступ к одному файлу"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จำเป็นต้องเข้าถึงไฟล์เดียว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tek bir dosyaya erişim gerekiyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Потрібен доступ до одного файлу"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cần truy cập vào một tập tin"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需要访问一个文件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需要存取一個檔案"
+          }
+        }
+      }
+    },
     "Access to the layout table was not granted" : {
       "localizations" : {
         "cs" : {
@@ -105840,6 +105958,124 @@
         }
       }
     },
+    "Grant Access to the Override Indicator's Settings" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udělte přístup k nastavení indikátoru přepsání"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewähren Sie Zugriff auf die Einstellungen des Override-Indikators"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otorgar acceso a la configuración del indicador de anulación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accorder l'accès aux paramètres de l'indicateur de remplacement"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hozzáférés engedélyezése a felülbírálás jelző beállításaihoz"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berikan Akses ke Pengaturan Indikator Override"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concedi l'accesso alle impostazioni dell'indicatore di sostituzione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーバーライド インジケーターの設定へのアクセスを許可する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재정의 표시기 설정에 대한 액세스 권한 부여"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verleen toegang tot de instellingen van de overschrijfindicator"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyznaj dostęp do ustawień wskaźnika zastąpienia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conceda acesso às configurações do indicador de substituição"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предоставить доступ к настройкам индикатора переопределения"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้สิทธิ์การเข้าถึงการตั้งค่าของตัวบ่งชี้แทนที่"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçersiz Kılma Göstergesinin Ayarlarına Erişim Ver"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Надайте доступ до налаштувань індикатора заміни"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cấp quyền truy cập vào cài đặt của chỉ báo ghi đè"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问覆盖指示器设置的权限"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予存取覆寫指示器設定的權限"
+          }
+        }
+      }
+    },
     "Grant Full Disk Access" : {
       "localizations" : {
         "cs" : {
@@ -113869,6 +114105,124 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隱藏「隱藏」和「始終隱藏」的項目，並阻止懸停將其顯示出來。關閉此項會恢復之前顯示的內容。"
+          }
+        }
+      }
+    },
+    "Hide the System & App Protection Override indicator" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skryjte indikátor System & App Protection Override"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blenden Sie die Anzeige „System & App Protection Override“ aus"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar el indicador de anulación de protección de aplicaciones del sistema &"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer l'indicateur de remplacement de la protection des applications du système &"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A System & App Protection Override jelző elrejtése"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sembunyikan indikator Sistem & Pengabaian Perlindungan Aplikasi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi l'indicatore di override della protezione dell'app del sistema &."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム & アプリ保護オーバーライド インジケーターを非表示にする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 & 앱 보호 재정의 표시 숨기기"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het systeem verbergen & Indicator voor overschrijven van app-beveiliging"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukryj wskaźnik obejścia ochrony aplikacji systemowej &."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar o indicador de substituição da proteção do aplicativo do sistema &"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть индикатор «Система & переопределения защиты приложений»"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนตัวบ่งชี้ระบบ & App Protection Override"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistemi Gizle & Uygulama Korumasını Geçersiz Kılma göstergesi"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приховати індикатор System & App Protection Override"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn chỉ báo Ghi đè bảo vệ ứng dụng hệ thống &"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏系统与应用保护覆盖指示器"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隱藏「系統與 App 保護覆寫」指示器"
           }
         }
       }
@@ -130002,6 +130356,124 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 %@ Bar 固定在其開啟的位置。關閉此項即可拖移其背景；下次開啟時會回到原來的位置。"
+          }
+        }
+      }
+    },
+    "Keeps the Live Activities setting under System & App Protection Override off for every app, and the indicator in Always Hidden. Other Live Activities still show." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ponechá nastavení Živé aktivity v části Systém & Přepsání ochrany aplikací vypnuté pro každou aplikaci a indikátor v Vždy skrytý. Ostatní živé aktivity se stále zobrazují."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Behält die Live-Aktivitäten-Einstellung unter System & App Protection Override für jede App deaktiviert und den Indikator in „Immer versteckt“. Andere Live-Aktivitäten werden weiterhin angezeigt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mantiene desactivada la configuración de Actividades en vivo en Sistema & Anulación de protección de aplicaciones para todas las aplicaciones y el indicador en Siempre escondido. Otras actividades en vivo aún se muestran."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maintient le paramètre Activités en direct sous Système & Remplacement de la protection des applications désactivé pour chaque application et l'indicateur dans Toujours caché. D'autres activités en direct sont toujours affichées."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kikapcsolva tartja az Élő tevékenységek beállítást a Rendszer & Alkalmazásvédelem felülbírálása alatt minden alkalmazásnál, a jelzőt pedig a Mindig Rejtett alatt. A többi élő tevékenység továbbra is látható."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tetap menonaktifkan pengaturan Aktivitas Langsung di Sistem & Pengabaian Perlindungan Aplikasi untuk setiap aplikasi, dan indikator di Selalu Tersembunyi. Aktivitas Langsung lainnya masih ditampilkan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mantiene disattivata l'impostazione Attività live in Sistema & Ignora protezione app per ogni app e l'indicatore in Sempre nascosto. Altre attività dal vivo vengono ancora visualizzate."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのアプリのシステム & アプリ保護オーバーライドのライブ アクティビティ設定をオフにし、常に非表示 のインジケーターを維持します。他のライブ アクティビティは引き続き表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 앱에 대해 시스템 & 앱 보호 재정의 아래의 실시간 활동 설정을 유지하고 항상 숨김의 표시기를 유지합니다. 다른 실시간 활동은 계속 표시됩니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houdt de instelling Live-activiteiten onder Systeem & App-beveiliging negeren uitgeschakeld voor elke app, en de indicator in Altijd verborgen. Andere live-activiteiten worden nog steeds weergegeven."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymuje ustawienie Aktywności na żywo w Systemie & Zastąpienie ochrony aplikacji wyłączone dla każdej aplikacji i wskaźnik w Zawsze ukryty. Inne aktywności na żywo są nadal wyświetlane."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mantém a configuração de atividades ao vivo em Sistema & Substituição de proteção de aplicativos desativada para todos os aplicativos e o indicador em Sempre oculto. Outras atividades ao vivo ainda são exibidas."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохраняет настройку «Интерактивные действия» в разделе «Система & Переопределение защиты приложений» для каждого приложения и индикатор в Всегда скрыто. Другие живые действия по-прежнему отображаются."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คงการตั้งค่ากิจกรรมสดไว้ภายใต้ระบบ & ปิดการป้องกันแอปแทนที่สำหรับทุกแอป และตัวบ่งชี้ใน ซ่อนอยู่เสมอ กิจกรรมสดอื่นๆ ยังคงแสดงอยู่"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem & Uygulama Korumasını Geçersiz Kılma altındaki Canlı Etkinlikler ayarını her uygulama için kapalı tutar ve Daima Gizli içindeki göstergeyi korur. Diğer Canlı Etkinlikler hâlâ gösteriliyor."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберігає параметр Live Activities у System & App Protection Override вимкненим для кожної програми та індикатор у Завжди прихований. Інші живі дії все ще відображаються."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ cài đặt Hoạt động trực tiếp trong Ghi đè bảo vệ ứng dụng hệ thống & cho mọi ứng dụng và chỉ báo trong Luôn ẩn. Các hoạt động trực tiếp khác vẫn hiển thị."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让「系统与应用保护覆盖」下的实时活动设置对所有 App 保持关闭，并把指示器放在「始终隐藏」中。其他实时活动仍会显示。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "讓「系統與 App 保護覆寫」下的「即時動態」設定對所有 App 保持關閉，並將指示器放在「始終隱藏」中。其他「即時動態」仍會顯示。"
           }
         }
       }
@@ -214411,6 +214883,124 @@
         }
       }
     },
+    "Select “com.apple.universalaccess.plist” to let %@ keep the override indicator hidden. %@ is granted access to this one file only." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte „com.apple.universalaccess.plist“, aby %@ ponechal indikátor přepsání skrytý. %@ má udělen přístup pouze k tomuto jednomu souboru."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie „com.apple.universalaccess.plist“, damit %@ die Überschreibungsanzeige ausgeblendet hält. %@ erhält nur Zugriff auf diese eine Datei."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccione “com.apple.universalaccess.plist” para permitir que %@ mantenga el indicador de anulación oculto. %@ solo tiene acceso a este archivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez «com.apple.universalaccess.plist» pour laisser %@ conserver l'indicateur de remplacement caché. %@ n'a accès qu'à ce seul fichier."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Válassza ki a „com.apple.universalaccess.plist” elemet, hogy a %@ megtartsa a felülbírálási jelzőt rejtett. %@ csak ehhez az egyetlen fájlhoz kap hozzáférést."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih “com.apple.universalaccess.plist” untuk membiarkan %@ mempertahankan indikator override tersembunyi. %@ hanya diberikan akses ke satu file ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selezionare \"com.apple.universalaccess.plist\" per consentire a %@ di mantenere l'indicatore di sostituzione nascosto. A %@ è concesso l'accesso solo a questo file."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「com.apple.universalaccess.plist」を選択して、%@ にオーバーライド インジケーター 非表示 を保持させます。 %@ には、この 1 つのファイルへのアクセスのみが許可されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@이 재정의 표시기 숨김을 유지하도록 하려면 “com.apple.universalaccess.plist”를 선택하십시오. %@에게는 이 파일 하나에만 액세스 권한이 부여되었습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer “com.apple.universalaccess.plist” om %@ de override-indicator verborgen te laten behouden. %@ krijgt alleen toegang tot dit ene bestand."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz „com.apple.universalaccess.plist”, aby %@ zachował wskaźnik zastąpienia ukryty. %@ ma dostęp tylko do tego jednego pliku."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecione “com.apple.universalaccess.plist” para permitir que %@ mantenha o indicador de substituição escondido. %@ tem acesso apenas a este arquivo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите «com.apple.universalaccess.plist», чтобы позволить %@ сохранить индикатор переопределения скрытый. %@ предоставлен доступ только к этому файлу."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือก “com.apple.universalaccess.plist” เพื่อให้ %@ เก็บตัวบ่งชี้แทนที่ ที่ซ่อนอยู่ %@ ได้รับสิทธิ์เข้าถึงไฟล์นี้เพียงไฟล์เดียวเท่านั้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@'ın geçersiz kılma göstergesini gizlenmiş korumasına izin vermek için “com.apple.universalaccess.plist”i seçin. %@'e yalnızca bu tek dosyaya erişim izni verildi."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виберіть «com.apple.universalaccess.plist», щоб дозволити %@ зберегти індикатор перевизначення прихований. %@ має доступ лише до цього одного файлу."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn “com.apple.universalaccess.plist” để cho %@ giữ chỉ báo ghi đè ẩn giấu. %@ chỉ được cấp quyền truy cập vào một tệp này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择「com.apple.universalaccess.plist」，让 %@ 保持隐藏覆盖指示器。%@ 只会被授予访问这一个文件的权限。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇「com.apple.universalaccess.plist」，讓 %@ 能將覆寫指示器保持隱藏。%@ 只會取得這一個檔案的存取權限。"
+          }
+        }
+      }
+    },
     "Select “group.com.apple.controlcenter.plist” to let %@ hide apps the way System Settings does. %@ is granted access to this one file only." : {
       "localizations" : {
         "cs" : {
@@ -284517,6 +285107,124 @@
         }
       }
     },
+    "While this is on, the Live Activities setting under System & App Protection Override stays off for every app, and stays off if you turn it on for one: %@ switches it off again at once, for apps that open later too. The indicator is left as a small icon, kept in Always Hidden. Only this indicator is affected; other Live Activities, such as deliveries and timers, still show on the menu bar. Turning this off puts the settings back as you had them." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je tato možnost zapnutá, nastavení Živé aktivity v části Přepsání ochrany aplikací systému & zůstane vypnuté pro každou aplikaci a zůstane vypnuté, pokud ji pro jednu zapnete: %@ jej okamžitě znovu vypne, pro aplikace, které se otevřou také později. Indikátor je ponechán jako malá ikona, uložená v Vždy skrytý. Je ovlivněn pouze tento indikátor; další živé aktivity, jako jsou dodávky a časovače, se stále zobrazují na liště nabídek. Když toto vypnete, vrátíte nastavení zpět tak, jak jste je měli."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Während dies aktiviert ist, bleibt die Einstellung „Live-Aktivitäten“ unter System & App Protection Override für jede App deaktiviert und bleibt auch deaktiviert, wenn Sie sie für eine App aktivieren: %@ schaltet sie sofort wieder aus, auch für Apps, die später geöffnet werden. Der Indikator verbleibt als kleines Symbol in „Immer versteckt“. Nur dieser Indikator ist betroffen; Andere Live-Aktivitäten wie Lieferungen und Timer werden weiterhin in der Menüleiste angezeigt. Wenn Sie dies deaktivieren, werden die Einstellungen auf den ursprünglichen Zustand zurückgesetzt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mientras esto está activado, la configuración de Actividades en vivo en Sistema & Anulación de protección de aplicaciones permanece desactivada para todas las aplicaciones y permanece desactivada si la activa para una: %@ la desactiva nuevamente de inmediato, también para las aplicaciones que se abren más tarde. El indicador se deja como un pequeño icono, guardado en Siempre escondido. Sólo este indicador se ve afectado; Otras actividades en vivo, como entregas y cronómetros, aún se muestran en la barra de menú. Al desactivar esto, la configuración vuelve a ser como la tenía."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tant que cette option est activée, le paramètre Activités en direct sous Système & Remplacement de la protection des applications reste désactivé pour chaque application, et reste désactivé si vous l'activez pour une : %@ le désactive à nouveau immédiatement, pour les applications qui s'ouvrent également plus tard. L'indicateur est laissé sous la forme d'une petite icône, conservée dans Toujours caché. Seul cet indicateur est concerné ; d'autres activités en direct, telles que les livraisons et les minuteurs, s'affichent toujours dans la barre de menus. La désactivation de cette option rétablit les paramètres tels que vous les aviez."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amíg ez be van kapcsolva, a Rendszer & Alkalmazásvédelem felülbírálása alatti Élő tevékenységek beállítása kikapcsolva marad minden alkalmazásnál, és kikapcsolva marad, ha az egyiknél bekapcsolja: a %@ egyszerre kikapcsolja, a később megnyíló alkalmazásoknál is. A jelző egy kis ikonként marad meg, amelyet az Mindig Rejtett-ben tartanak. Csak ezt a mutatót érinti; a többi élő tevékenység, például a kézbesítések és az időzítők továbbra is megjelennek a menüsorban. Ha kikapcsolja, a beállítások visszaállnak az eredeti állapotba."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat ini aktif, pengaturan Aktivitas Langsung di Sistem & Pengabaian Perlindungan Aplikasi tetap nonaktif untuk setiap aplikasi, dan tetap nonaktif jika Anda mengaktifkannya untuk satu aplikasi: %@ menonaktifkannya lagi sekaligus, untuk aplikasi yang juga dibuka nanti. Indikator dibiarkan sebagai ikon kecil, disimpan di Selalu Tersembunyi. Hanya indikator ini yang terpengaruh; Aktivitas Langsung lainnya, seperti pengiriman dan pengatur waktu, masih ditampilkan di bilah menu. Menonaktifkan ini akan mengembalikan pengaturan seperti sebelumnya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mentre è attiva, l'impostazione Attività in tempo reale in Sistema & Ignora protezione app rimane disattivata per ogni app e rimane disattivata se la attivi per una: %@ la disattiva di nuovo immediatamente, anche per le app che si aprono in seguito. L'indicatore viene lasciato come una piccola icona, conservata in Sempre nascosto. Solo questo indicatore è interessato; altre attività live, come consegne e timer, vengono ancora visualizzate nella barra dei menu. La disattivazione ripristina le impostazioni come le avevi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これがオンになっている間、システム & アプリ保護オーバーライドのライブ アクティビティ設定はすべてのアプリでオフのままで、1 つのアプリでオンにしてもオフのままです。%@ は、後で開くアプリについても一度に再度オフにします。インジケーターは小さなアイコンとして残され、常に非表示 に保持されます。この指標のみが影響を受けます。配信やタイマーなどの他のライブ アクティビティは引き続きメニュー バーに表示されます。これをオフにすると、設定が元の状態に戻ります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 기능이 켜져 있는 동안 시스템 & 앱 보호 재정의 아래의 실시간 활동 설정은 모든 앱에 대해 꺼져 있고, 한 앱에 대해 켜면 꺼진 상태로 유지됩니다. %@ 나중에 열리는 앱에 대해서도 한 번에 다시 전환합니다. 표시기는 항상 숨김에 작은 아이콘으로 남습니다. 이 표시기만 영향을 받습니다. 배달 및 타이머와 같은 기타 실시간 활동은 여전히 ​​메뉴 표시줄에 표시됩니다. 이 기능을 끄면 설정이 원래대로 돌아갑니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terwijl dit is ingeschakeld, blijft de instelling Live-activiteiten onder Systeem & App-beveiliging overschrijven uitgeschakeld voor elke app, en blijft uitgeschakeld als u deze voor één app inschakelt: %@ schakelt deze in één keer weer uit, ook voor apps die later worden geopend. De indicator wordt achtergelaten als een klein pictogram, bewaard in Altijd verborgen. Alleen deze indicator wordt beïnvloed; andere Live-activiteiten, zoals bezorgingen en timers, worden nog steeds weergegeven in de menubalk. Als u dit uitschakelt, worden de instellingen teruggezet zoals u ze had."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy ta opcja jest włączona, ustawienie Aktywności na żywo w obszarze System & Zastąpienie ochrony aplikacji pozostaje wyłączone dla każdej aplikacji i pozostaje wyłączone, jeśli włączysz je dla jednej: %@ wyłącza je ponownie od razu, także w przypadku aplikacji, które otwierają się później. Wskaźnik pozostaje w postaci małej ikony, przechowywanej w Zawsze ukryty. Dotyczy to tylko tego wskaźnika; inne aktywności na żywo, takie jak dostawy i liczniki czasu, są nadal wyświetlane na pasku menu. Wyłączenie tej opcji powoduje przywrócenie ustawień do stanu poprzedniego."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enquanto estiver ativado, a configuração de Atividades ao vivo em Sistema & Substituição de proteção de aplicativos permanece desativada para todos os aplicativos e permanece desativada se você ativá-lo para um: %@ desliga-o novamente de uma vez, para aplicativos que abrem mais tarde também. O indicador é deixado como um pequeno ícone, mantido em Sempre oculto. Apenas este indicador é afetado; outras atividades ao vivo, como entregas e cronômetros, ainda aparecem na barra de menu. Desativar isso coloca as configurações de volta como estavam."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока этот параметр включен, параметр «Живые действия» в разделе «Система» & «Переопределение защиты приложений» остается отключенным для каждого приложения и остается выключенным, если вы включаете его для одного: %@ сразу же отключает его, для приложений, которые открываются позже. Индикатор оставлен в виде небольшого значка и хранится в Всегда скрыто. Затрагивается только этот показатель; другие интерактивные действия, такие как доставка и таймеры, по-прежнему отображаются в строке меню. Отключение этого параметра возвращает настройки в прежнее состояние."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขณะที่เปิดอยู่ การตั้งค่ากิจกรรมสดภายใต้ระบบ & แทนที่การป้องกันแอปจะปิดอยู่สำหรับทุกแอป และจะปิดอยู่หากคุณเปิดไว้หนึ่งรายการ: %@ ปิดอีกครั้งในครั้งเดียวสำหรับแอปที่เปิดในภายหลังด้วย ตัวบ่งชี้จะเหลือไว้เป็นไอคอนขนาดเล็กเก็บไว้ใน ซ่อนอยู่เสมอ เฉพาะตัวบ่งชี้นี้เท่านั้นที่ได้รับผลกระทบ กิจกรรมสดอื่นๆ เช่น การจัดส่งและการจับเวลา ยังคงแสดงบนแถบเมนู การปิดการตั้งค่านี้จะทำให้การตั้งค่ากลับมาเหมือนเดิม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu açıkken, Sistem & Uygulama Korumasını Geçersiz Kılma altındaki Canlı Etkinlikler ayarı her uygulama için kapalı kalır ve bir uygulama için açarsanız kapalı kalır: %@, daha sonra açılacak uygulamalar için de aynı anda tekrar kapatır. Gösterge, Daima Gizli içinde tutulan küçük bir simge olarak bırakılır. Yalnızca bu gösterge etkilenir; teslimatlar ve zamanlayıcılar gibi diğer Canlı Etkinlikler menü çubuğunda gösterilmeye devam eder. Bunu kapatmak, ayarları eski haline döndürür."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поки це ввімкнено, параметр Live Activities у розділі System & App Protection Override залишається вимкненим для кожної програми та залишається вимкненим, якщо ви вмикаєте його для однієї: %@ вимикає його знову одразу для програм, які відкриваються пізніше. Індикатор залишився у вигляді маленької піктограми, зберігається в Завжди прихований. Впливає тільки на цей показник; інші дії в реальному часі, такі як доставки та таймери, все ще відображаються на панелі меню. Якщо вимкнути цю функцію, налаштування відновлюються."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi tính năng này được bật, cài đặt Hoạt động trực tiếp trong Ghi đè bảo vệ ứng dụng hệ thống & sẽ tắt đối với mọi ứng dụng và sẽ tắt nếu bạn bật nó cho một ứng dụng: %@ sẽ tắt lại ngay lập tức đối với các ứng dụng mở sau. Chỉ báo được để lại dưới dạng một biểu tượng nhỏ, được giữ trong Luôn ẩn. Chỉ chỉ báo này bị ảnh hưởng; các Hoạt động trực tiếp khác, chẳng hạn như giao hàng và tính giờ, vẫn hiển thị trên thanh menu. Việc tắt tính năng này sẽ đưa các cài đặt trở lại như cũ."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启此项后，「系统与应用保护覆盖」下的「实时活动」设置会对所有 App 保持关闭；即使你为某个 App 开启，它也会保持关闭：%@ 会立即将其再次关闭，对之后打开的 App 也是如此。指示灯会保留为一个小图标，并放在「始终隐藏」中。只有这个指示灯会受影响；其他实时活动（例如配送和计时器）仍会显示在菜单栏上。关闭此项后，设置会恢复为你之前的状态。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟此項期間，「系統與 App 保護覆寫」下的「即時動態」設定會對所有 App 保持關閉；即使你為某個 App 開啟，也同樣會保持關閉：%@ 會立刻再次將其關閉，對之後才開啟的 App 也是如此。指示燈會保留為小型圖示，並存放在「始終隱藏」中。只有這個指示燈會受影響；其他即時動態，例如外送與計時器，仍會顯示在選單列上。關閉此項後，設定會回復成你原本的狀態。"
+          }
+        }
+      }
+    },
     "While you share your screen or mirror a display. macOS offers no way to see that another app is recording the screen, so recordings are not covered." : {
       "localizations" : {
         "cs" : {
@@ -297203,6 +297911,124 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 會讓此項目保持顯示，因此無法隱藏。"
+          }
+        }
+      }
+    },
+    "macOS keeps those switches in one protected file. In the file window that opens, choose “com.apple.universalaccess.plist”, and %@ gets access to it alone. Full Disk Access works too, and also covers command-line tools that hold the override." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS uchovává tyto přepínače v jednom chráněném souboru. V okně souboru, které se otevře, vyberte „com.apple.universalaccess.plist“ a %@ k němu získá přístup sám. Plný přístup k disku funguje také a také pokrývá nástroje příkazového řádku, které přepisují."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS speichert diese Schalter in einer geschützten Datei. Wählen Sie im sich öffnenden Dateifenster „com.apple.universalaccess.plist“ und %@ erhält allein Zugriff darauf. Der vollständige Festplattenzugriff funktioniert ebenfalls und deckt auch Befehlszeilentools ab, die die Überschreibung übernehmen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS mantiene esos modificadores en un archivo protegido. En la ventana de archivo que se abre, elija \"com.apple.universalaccess.plist\" y %@ tendrá acceso a él solo. El acceso total al disco también funciona y también cubre las herramientas de línea de comandos que mantienen la anulación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS conserve ces commutateurs dans un seul fichier protégé. Dans la fenêtre de fichier qui s'ouvre, choisissez « com.apple.universalaccess.plist », et %@ y aura accès seul. L'accès complet au disque fonctionne également et couvre également les outils de ligne de commande qui contiennent le remplacement."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A macOS ezeket a kapcsolókat egyetlen védett fájlban tartja. A megnyíló fájlablakban válassza ki a „com.apple.universalaccess.plist” elemet, és %@ egyedül fog hozzáférni. A teljes lemezelérés is működik, és lefedi a felülbírálást hordozó parancssori eszközöket is."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS menyimpan sakelar tersebut dalam satu file yang dilindungi. Di jendela file yang terbuka, pilih “com.apple.universalaccess.plist”, dan %@ mendapatkan akses ke file tersebut sendiri. Akses Disk Penuh juga berfungsi, dan juga mencakup alat baris perintah yang menahan override."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS mantiene questi parametri in un unico file protetto. Nella finestra del file che si apre, scegli \"com.apple.universalaccess.plist\" e %@ potrà accedervi da solo. Anche l'accesso completo al disco funziona e copre anche gli strumenti da riga di comando che contengono l'override."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS では、これらのスイッチが 1 つの保護されたファイルに保存されます。開いたファイル ウィンドウで「com.apple.universalaccess.plist」を選択すると、%@ が単独でそれにアクセスできるようになります。フル ディスク アクセスも機能し、オーバーライドを保持するコマンド ライン ツールもカバーします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS는 해당 스위치를 하나의 보호된 파일에 보관합니다. 열리는 파일 창에서 \"com.apple.universalaccess.plist\"를 선택하면 %@이(가) 단독으로 접근할 수 있습니다. 전체 디스크 액세스도 작동하며 재정의를 유지하는 명령줄 도구도 포함합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS bewaart deze schakelaars in één beveiligd bestand. In het geopende bestandsvenster kiest u “com.apple.universalaccess.plist” en %@ krijgt er alleen toegang toe. Volledige schijftoegang werkt ook, en omvat ook opdrachtregelprogramma's die de overschrijving behouden."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS przechowuje te przełączniki w jednym chronionym pliku. W oknie pliku, które zostanie otwarte, wybierz „com.apple.universalaccess.plist”, a %@ uzyska dostęp do samego pliku. Pełny dostęp do dysku również działa i obejmuje także narzędzia wiersza poleceń, które przechowują zastąpienie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O macOS mantém essas opções em um arquivo protegido. Na janela de arquivo que se abre, escolha “com.apple.universalaccess.plist” e %@ obtém acesso a ele sozinho. O Full Disk Access também funciona e também abrange ferramentas de linha de comando que contêm a substituição."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS хранит эти переключатели в одном защищенном файле. В открывшемся окне файла выберите «com.apple.universalaccess.plist», и %@ получит доступ только к нему. Полный доступ к диску тоже работает, а также охватывает инструменты командной строки, которые поддерживают переопределение."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS เก็บสวิตช์เหล่านั้นไว้ในไฟล์ที่ได้รับการป้องกันเพียงไฟล์เดียว ในหน้าต่างไฟล์ที่เปิดขึ้น ให้เลือก “com.apple.universalaccess.plist” และ %@ จะเข้าถึงได้โดยลำพัง การเข้าถึงดิสก์แบบเต็มก็ใช้งานได้เช่นกัน และยังครอบคลุมถึงเครื่องมือบรรทัดคำสั่งที่เก็บการแทนที่อีกด้วย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS bu anahtarları tek bir korumalı dosyada tutar. Açılan dosya penceresinde “com.apple.universalaccess.plist”i seçin ve %@ bu dosyaya tek başına erişebilir. Tam Disk Erişimi de çalışır ve ayrıca geçersiz kılmayı içeren komut satırı araçlarını da kapsar."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS зберігає ці перемикачі в одному захищеному файлі. У вікні файлу, що відкриється, виберіть «com.apple.universalaccess.plist», і %@ отримає доступ лише до нього. Повний доступ до диска також працює, а також охоплює інструменти командного рядка, які зберігають перевизначення."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS giữ các công tắc đó trong một tệp được bảo vệ. Trong cửa sổ tệp mở ra, hãy chọn “com.apple.universalaccess.plist” và %@ chỉ có quyền truy cập vào tệp đó. Full Disk Access cũng hoạt động và cũng bao gồm các công cụ dòng lệnh giữ quyền ghi đè."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 会把这些开关保存在一个受保护的文件中。在打开的文件窗口中选择“com.apple.universalaccess.plist”，%@ 便只会获得这个文件的访问权限。完全磁盘访问权限也可以，而且同样涵盖持有该覆盖项的命令行工具。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 會將這些開關儲存在一個受保護的檔案中。在開啟的檔案視窗中選擇「com.apple.universalaccess.plist」，%@ 就只會取得這個檔案的存取權限。完整磁碟存取權也適用，而且同樣涵蓋持有此覆寫項目的命令列工具。"
           }
         }
       }

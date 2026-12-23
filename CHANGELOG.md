@@ -26,6 +26,7 @@ the items under New and Fixed.
 
 ### New
 
+- **Hide the System & App Protection Override indicator** under Settings › Layout › Options. With Native hiding, music controls and other Live Activities stay visible. Turning the switch off restores your previous choices. Backported from [#1929](https://github.com/thaw-app/Thaw/pull/1929) and [#1941](https://github.com/thaw-app/Thaw/pull/1941).
 - **Keep Tailscale visible while disconnected.** For the standalone Mac app, hide the icon and turn on "Show when its icon changes" in Layout. Thaw shows the icon until the VPN reconnects.
 - **Keep WeChat and WeCom in the menu bar while they show an unread count.** In Layout, enable "Show when its icon changes" and choose "Keep shown while unread". Thaw checks the Dock badge if the menu bar title is unavailable. For other apps that change their menu bar title, choose Use Current to save a normal title. The item hides again when the title returns to normal.
 
