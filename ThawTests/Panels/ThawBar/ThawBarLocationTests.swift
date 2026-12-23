@@ -149,6 +149,18 @@ struct ThawBarPointerPlacementTests {
         #expect(abs(fixture.panel.frame.midX - iconX) < 1)
     }
 
+    @Test("An opening that moves to another display retries the icon only on the new display")
+    func retryFollowsOpeningDisplay() async {
+        let retry = ThawBarAnchorRetry()
+        let opening = ContinuousClock.now
+        var placements: [Int] = []
+        retry.schedule(for: .thawIcon, opening: opening, on: 1) { placements.append(1) }
+        retry.schedule(for: .thawIcon, opening: opening, on: 2) { placements.append(2) }
+        retry.schedule(for: .thawIcon, opening: opening, on: 2) { placements.append(3) }
+        await retry.waitUntilFinished()
+        #expect(placements == [2])
+    }
+
     private func withPanel(
         location: ThawBarLocation = .dynamic,
         showsIcon: Bool = false,

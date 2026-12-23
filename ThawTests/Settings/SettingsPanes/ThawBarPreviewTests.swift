@@ -189,11 +189,20 @@ struct ThawBarPreviewTests {
         #expect(on.elements(role: .button, label: "Turn On & Open").isEmpty)
         #expect(on.texts().contains("Preview uses the current hidden section. Open the real \(Constants.displayName) Bar to use it."))
 
+        world.appState.settings.thawBar.useThawBarOnNotchOverflow = false
         let off = render(ThawBarPreviewFooter(useThawBar: false, displayID: displayID), appState: world.appState)
         _ = await off.texts(once: "Preview uses the current")
         #expect(!off.elements(role: .button, label: "Turn On & Open").isEmpty)
         #expect(off.elements(role: .button, label: "Open \(Constants.displayName) Bar").isEmpty)
         #expect(off.texts().contains("Preview uses the current hidden section. The \(Constants.displayName) Bar is off on this display."))
+
+        world.appState.settings.thawBar.useThawBarOnNotchOverflow = true
+        let overflow = render(ThawBarPreviewFooter(useThawBar: false, displayID: displayID), appState: world.appState)
+        let caption = await overflow.texts(once: "Preview uses the current hidden section.")
+        let expected = NSScreen.screen(for: displayID)?.hasNotch == true
+            ? "Preview uses the current hidden section. The \(Constants.displayName) Bar is off on this display, but it still opens when items don't fit beside the notch."
+            : "Preview uses the current hidden section. The \(Constants.displayName) Bar is off on this display."
+        #expect(caption.contains(expected))
     }
 
     /// Presses a button with the settings process's link set to one that keeps what it is asked to send,

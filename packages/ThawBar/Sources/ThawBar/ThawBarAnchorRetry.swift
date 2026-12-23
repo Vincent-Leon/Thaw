@@ -17,11 +17,19 @@ final class ThawBarAnchorRetry {
 
     private let slot = TaskSlot()
     private var opening: ContinuousClock.Instant?
+    private var displayID: CGDirectDisplayID?
 
-    /// Runs place after the delay, once per open and only when the bar belongs under the icon.
-    func schedule(for location: ThawBarLocation, opening: ContinuousClock.Instant?, _ place: @escaping @MainActor () -> Void) {
-        guard location == .thawIcon, opening != self.opening else { return }
+    /// A resize can request placement on the old screen before the panel reaches its target.
+    /// Replace that retry when the display changes, but ignore repeated layouts on the same screen.
+    func schedule(
+        for location: ThawBarLocation,
+        opening: ContinuousClock.Instant?,
+        on displayID: CGDirectDisplayID,
+        _ place: @escaping @MainActor () -> Void
+    ) {
+        guard location == .thawIcon, let opening, opening != self.opening || displayID != self.displayID else { return }
         self.opening = opening
+        self.displayID = displayID
         slot.replace { [weak self] ticket in
             try? await Task.sleep(for: Self.delay)
             guard self?.slot.isCurrent(ticket) == true else { return }

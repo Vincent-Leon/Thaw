@@ -30,6 +30,8 @@ struct MenuBarGeometryCacheTests {
 
     @Test("Cleaning up disconnected displays keeps the connected display's height")
     func cleanupKeepsConnectedDisplays() throws {
+        // Another display may already have a taller bar cached. Populate this test's cache from scratch.
+        NSScreen.invalidateMenuBarGeometryCache()
         let height = try #require(cachedMainHeight(), "The test needs a menu bar window on the main display")
         NSScreen.cleanupDisconnectedDisplayCaches()
         #expect(NSScreen.tallestCachedMenuBarHeight == height)
