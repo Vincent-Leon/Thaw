@@ -46,6 +46,8 @@ struct LayoutSettingsPagesRenderTests {
         let page = page(MenuBarLayoutSettingsPane(itemManager: appState.itemManager), appState: appState)
         let texts = await page.texts(once: "Item arrangement")
         #expect(texts.contains { $0.contains("Hiding method") })
+        #expect(texts.contains { $0.contains("Hide the System & App Protection Override indicator") })
+        #expect(!appState.settings.layout.hideOverrideIndicator)
         #expect(texts.contains { $0.contains("Overflow and previews") })
         let bars = page.views(LayoutBarScrollView.self)
         #expect(!bars.isEmpty && bars.allSatisfy { !$0.hasHorizontalScroller }, "the bars wrap rather than scroll sideways")
