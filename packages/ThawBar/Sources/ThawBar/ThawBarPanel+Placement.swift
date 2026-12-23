@@ -156,7 +156,7 @@ extension ThawBarPanel {
             // Log the unresolved anchor so right-edge fallback is distinguishable from an ignored setting.
             diagLog.warning("ThawBar: \(resolved) did not resolve an anchor; parking at the screen's right edge")
             let lookAgain: @MainActor () -> Void = { [weak self] in self?.retryIconAnchor(on: screen) }
-            anchorRetry.schedule(for: resolved, opening: lastShowTimestamp, lookAgain)
+            anchorRetry.schedule(for: resolved, opening: lastShowTimestamp, on: screen.thawBarDisplayID, lookAgain)
             return CGPoint(x: rightEdgeX, y: y)
         }
         let clamped = desiredX.clamped(to: xRange)
